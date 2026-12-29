@@ -1,0 +1,9 @@
+# Archivo global (>100 MB, supera el límite de GitHub sin Git LFS)
+# Los datos de Perú ya están incluidos en viirs-jpss1_2025_Peru.csv
+viirs-jpss1_2025_all_countries.zip
+
+# Archivos temporales del sistema y QGIS
+Thumbs.db
+.DS_Store
+*.tmp
+*~
